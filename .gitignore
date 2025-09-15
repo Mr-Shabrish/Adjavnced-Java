@@ -1,0 +1,31 @@
+# NetBeans specific
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+.nb-gradle/
+
+# Compiled class files
+build/
+
+# Log files
+*.log
+
+# IDE settings
+.idea/
+*.iml
+
+# Maven
+/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# Local secrets (if any)
+# For example, a file with database passwords
+# local.properties
